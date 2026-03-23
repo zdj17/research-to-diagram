@@ -1,0 +1,30 @@
+{
+  "name": "wshuyi-research-to-diagram",
+  "owner": {
+    "name": "wshuyi"
+  },
+  "metadata": {
+    "description": "Deep research and auto-generate knowledge relationship diagrams in PDF format. From research to visualization in one tool.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "research-to-diagram",
+      "description": "Deep research and auto-generate knowledge relationship diagrams in PDF format. From research to visualization in one tool.",
+      "version": "1.0.0",
+      "author": {
+        "name": "wshuyi"
+      },
+      "source": "./",
+      "category": "productivity",
+      "tags": [    "research",
+    "diagram",
+    "visualization",
+    "knowledge-graph",
+    "graphviz",
+    "pdf",
+    "web-search",
+    "auto-research"]
+    }
+  ]
+}
